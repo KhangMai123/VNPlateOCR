@@ -1,0 +1,11 @@
+/.venv/
+__pycache__/
+*.py[cod]
+
+/AppPythonYOLO_OCR/outputs_hcmus_image_first_final/
+/PlateGatePC/bien_so_duoc_phep.txt
+/Group5_VietnameseLicensPlatesDetection.pdf
+
+/AppPythonYOLO_OCR/ffmpeg/bin/*.exe
+/HCMUS_VNPlateOCR_FINAL.exe
+/cuu.apk
